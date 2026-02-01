@@ -1,0 +1,8 @@
+Creating a mod is super simple:
+- Go into the `Mod Tool` panel and click `Create New Mod` at the bottom left. (Don't worry about anything else on screen :3)
+- For the namespace put your username, and for the mod name pick a suitable name for your mod.
+- Hit create!
+
+Technically that's all you need to do, but there's a couple more things you should do to keep your mod organized. Going forward, we'll refer to the `res://mods-unpacked/YourName-YourMod/` folder as your **mod** folder.
+- In your mod folder, create the folders `extensions` and `overwrites`
+- Edit the `manifest.json` file in your mod folder and add a description. If your mod will use a config, add the schema here too. [More info here](https://wiki.godotmodding.com/guides/modding/config_json/)
