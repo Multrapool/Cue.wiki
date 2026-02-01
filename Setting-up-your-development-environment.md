@@ -3,7 +3,7 @@ You'll need:
 - [Godot RE Tools](https://github.com/GDRETools/gdsdecomp/releases)
 - A steam install of Ultrapool (or an android APK, if you know what you're doing)
 
-1. Decompile Ultrapool with GDRE. This will be your modding environment
+1. Decompile Ultrapool with Godot RE Tools. This will be your modding environment
     - `RE Tools` -> `Recover project`
     - Select the .exe (or .apk)
     - Make sure all the files are selected, and that "Full Recovery" is selected
