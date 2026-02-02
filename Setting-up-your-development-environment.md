@@ -12,7 +12,7 @@ You'll need:
 2. Set up your environment (todo: global plugin)
     - Open your decompiled Ultrapool in Godot 4.5.1
     - Add `Mod Loader Dev Tool` from AssetLib to your environment 
-    - Download [Cue](https://github.com/Multrapool/Cue/releases), extract it, and place it in `res://mods-unpacked/Multrapool-Cue/` (you will have to create the parent folders)
+    - Download [Cue](https://github.com/Multrapool/Cue/releases) and extract it. Then, take `Multrapool-Cue\mods-unpacked\Multrapool-Cue` and place it in `res://mods-unpacked/Multrapool-Cue/` (you will have to create the parent folders.) You can delete the rest of the .zip file
     - (TEMPORARY) merge in these pull requests: [fixes indentation](https://github.com/GodotModding/godot-mod-loader/pull/587) [enable decompilation](https://github.com/GodotModding/godot-mod-loader/pull/588) [fixes multiple image formats](https://github.com/GodotModding/godot-mod-loader/pull/589)
     - (TEMPORARY) Right click `res://utils/utils.gd` and select `ModTool: Convert script to hooked version`
     - (TEMPORARY) Right click `res://event_manager.gd` and select `ModTool: Convert script to hooked version`
