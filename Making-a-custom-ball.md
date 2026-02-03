@@ -10,7 +10,7 @@ To make a custom ball, there are 2 files you need:
 
 Next, you want to make sure those files are loaded into the game. In your `mod_main.gd` inside the `_init()` function, add the following lines of code:
 ```gdscript
-var CUE := preload("res://mods-unpacked/Multrapool-Cue/cue.gd")
+var CUE := load("res://mods-unpacked/Multrapool-Cue/cue.gd")
     
 CUE.take_over(MOD_DIR, "data/balls_data/<YourName-YourMod-YourBall>.tres")
 ```
