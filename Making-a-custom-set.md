@@ -8,7 +8,7 @@ To make a custom set, there are 1 or 2 files you need:
 - A `BallSet` resource at `<mod folder>/overwrites/data/sets_data/<YourName-YourMod-YourSet>.tres`
 - If you want the set to have a custom poster, a texture at `<mod folder>/overwrites/ui/set-posters/<YourName-YourMod-YourSet>.png`
 
-Next, you want to make sure those files are loaded into the game. In your `mod_main.gd` inside the `_init()` function, `CUE.take_over` any files you've added. (See [Making a custom ball](https://github.com/Multrapool/Cue/wiki/Creating-a-mod) for how to use `CUE.take_over`.)
+Next, you want to make sure those files are loaded into the game. In your `mod_main.gd` inside the `_init()` function, `CUE.take_over` any necessary files. (See [Making a custom ball](https://github.com/Multrapool/Cue/wiki/Creating-a-mod) for how to use `CUE.take_over`.)
 
 ## Properties
 
