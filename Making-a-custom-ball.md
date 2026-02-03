@@ -8,10 +8,8 @@ To make a custom ball, there are 2 files you need:
 - A texture at `<mod folder>/overwrites/balls_textures/<YourName-YourMod-YourBall>.png`
 - A `BallResource` at `<mod folder>/overwrites/data/balls_data/<YourName-YourMod-YourBall>.tres`
 
-Next, you want to make sure those files are loaded into the game. In your `mod_main.gd` inside the `_init()` function, add the following lines of code:
+Next, you want to make sure those files are loaded into the game. In your `mod_main.gd` inside the `_init()` function, add the following code:
 ```gdscript
-var CUE := load("res://mods-unpacked/Multrapool-Cue/cue.gd")
-    
 CUE.take_over(MOD_DIR, "data/balls_data/<YourName-YourMod-YourBall>.tres")
 ```
 Note that the file path in `CUE.take_over` ends the same the path of the `BallResource`. Whenever you create a file in the `data` folder, you'll want to add a corresponding `CUE.take_over`. 
