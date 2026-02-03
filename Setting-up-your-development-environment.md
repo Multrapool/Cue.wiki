@@ -17,6 +17,7 @@ You'll need:
     - (TEMPORARY) Right click `res://utils/utils.gd` and select `ModTool: Convert script to hooked version`
     - (TEMPORARY) Right click `res://event_manager.gd` and select `ModTool: Convert script to hooked version`
     - (TEMPORARY) Right click `res://ui/shop.gd` and select `ModTool: Convert script to hooked version`
+    - Add the following line of code to your `mod_main.gd` file above all functions: `var CUE := load("res://mods-unpacked/Multrapool-Cue/cue.gd")`
 3. Test
     - Hit the play button on the top menubar. Ultraball should play! If you've installed everything correct, you should see the Multraball ball in the center of the table.
 
