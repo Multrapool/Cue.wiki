@@ -8,7 +8,7 @@ To make a custom deck, there are 1 (or more) files you need:
 - A `DeckResource` at `<mod folder>/overwrites/data/decks_data/<YourName-YourMod-YourDeck>.tres`
 - If you want any decorations for the deck selection screen, (see [Properties](#user-content-properties)) they should be at 
 `<mod folder>/overwrites/ui/deck_decorations/<your deck name>-X.png`, where `X` is which decoration it is.
-- If you want an icon for the player card in the shop, they should be at `<mod folder>/overwrites/ui/deck_diffs_icons/<your deck name>.png`
+- If you want an icon for the player card in the shop, they should be at `<mod folder>/overwrites/ui/deck_diffs_icons/<your deck name>-deck.png`
 
 Next, you want to make sure those files are loaded into the game. In your `mod_main.gd` inside the `_init()` function, `CUE.take_over` any necessary files. (See [Making a custom ball](https://github.com/Multrapool/Cue/wiki/Creating-a-mod) for how to use `CUE.take_over`.)
 
