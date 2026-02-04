@@ -57,3 +57,5 @@ This chunk of code will be your template for whenever you want to add custom beh
 Then, write your code! This function will run every time the specified event happens. If you want to know how some vanilla balls manage their events, check in `res://event_manager.gd`. 
 
 Note that a chunk of vanilla events check to make sure that the ball is alive before running the event; Cue doesn't do this. If you want that alive check, you'll have to add it yourself. `if !ball.will_be_alive(): return` is the way vanilla checks for it :3
+
+## Mass and Scale
