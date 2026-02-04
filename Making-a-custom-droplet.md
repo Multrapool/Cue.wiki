@@ -27,7 +27,7 @@ When working with this droplet, here are some things to keep in mind.
 var droplet = load("res://effects/droplet.tscn").instantiate()
 Global.gameManager.add_child(droplet)
 
-droplet.global_position = Vector2(100,100)
+droplet.global_position = Global.gameManager.get_random_free_position()
 droplet.set_type(my_custom_type)
 
 Global.gameManager.droplets.append(droplet)
