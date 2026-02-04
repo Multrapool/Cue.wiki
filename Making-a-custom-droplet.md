@@ -18,7 +18,7 @@ var my_custom_type = CUE.register_droplet(func(droplet:Droplet):
     # Process stuff here
     pass, func(droplet:Droplet):
     # Remove stuff here
-    )
+    pass)
 ```
 
 When working with this droplet, here are some things to keep in mind.
