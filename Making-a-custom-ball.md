@@ -59,3 +59,7 @@ Then, write your code! This function will run every time the specified event hap
 Note that a chunk of vanilla events check to make sure that the ball is alive before running the event; Cue doesn't do this. If you want that alive check, you'll have to add it yourself. `if !ball.will_be_alive(): return` is the way vanilla checks for it :3
 
 ## Mass and Scale
+
+To set your initial weight, you can call `CUE.set_initial_weight("<your ball id>", weight:Ball.WEIGHT_LEVEL)`.
+
+If you want more fine-grained control over your mass, scale and weight, you can call `CUE.initial_mass_scale_callback("<your ball id>", callback:Callable)`. The callable you'll supply to this should be of the form: `func(ball:Ball) -> { weight_state:Ball.WEIGHT_STATE, mass:float, scale:float }`. The default `mass` and `scale` are 1, and the default `weight_state` is `Ball.WEIGHT_STATE.NORMAL`.
