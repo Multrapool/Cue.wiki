@@ -10,7 +10,7 @@ This function returns an integer. Store this in a global variable somewhere; thi
 
 Your code should look something like this:
 ```gdscript
-const my_custom_type = CUE.register_droplet(func(droplet:Droplet):
+var my_custom_type = CUE.register_droplet(func(droplet:Droplet):
     # Initialize stuff here
     pass, func(droplet:Droplet, ball:Ball):
     # Collision stuff here
