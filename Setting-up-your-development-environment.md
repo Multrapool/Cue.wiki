@@ -25,3 +25,7 @@ You'll need:
     - Hit the play button on the top menubar. Ultraball should play! If you've installed everything correct, you should see the Multraball ball in the center of the table.
 
 you are now ready to start developing your mod :3
+
+## Important tips
+
+- Press "~" to open the debug console! There you can spawn in balls, give yourself money, and even win the round
