@@ -23,6 +23,6 @@ Next, edit the `BallSet` with your desired properties. Here's a cheatsheet for w
 - `requires_achievement`: Currently unused. If implemented, will probably be the achievement you have to get before the set is usable.
 - `available_in_demo`: If the set can show up if the game is in demo mode.
 - `id`: The id of this set. It should be the same as the set's filename (minus the .tres of course)
-- `main_color`: Unused
+- `main_color`: The color to tint your poster when displaying it
 
 </details>
