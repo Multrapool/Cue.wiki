@@ -12,6 +12,7 @@ You'll need:
 2. Set up your environment (todo: global plugin)
     - Open your decompiled Ultrapool in Godot 4.5.1
     - Search for the "Multrapool Bridge" plugin in the AssetLib page, add it to your project, and enable it
+        - (For now, the plugin isn't in the AssetLib. Download it from [here](https://github.com/Multrapool/Bridge/archive/refs/heads/main.zip) instead, and go to AssetLib > Import to import the plugin)
     - Go to Project > Tools > Multrapool Bridge: Init Environment and select it
     - Reload your project
 
