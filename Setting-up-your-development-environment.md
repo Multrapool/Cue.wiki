@@ -13,8 +13,8 @@ You'll need:
     - Open your decompiled Ultrapool in Godot 4.5.1
     - Search for the "Multrapool Bridge" plugin in the AssetLib page, add it to your project, and enable it
         - (For now, the plugin isn't in the AssetLib. Download it from [here](https://github.com/Multrapool/Bridge/releases/download/1.0.0/multrapool_bridge.zip) instead and go to AssetLib > Import to import the plugin)
-    - In Project > Project Settings > Globals, add `res://addons/mod_loader/mod_loader_store.gd` and then `res://addons/mod_loader/mod_loader.gd` to the globals list. `ModLoaderStore` should be first and `ModLoader` should be second
     - Go to Project > Tools > Multrapool Bridge: Init Environment and select it
+    - In Project > Project Settings > Globals, add `res://addons/mod_loader/mod_loader_store.gd` and then `res://addons/mod_loader/mod_loader.gd` to the globals list. `ModLoaderStore` should be first and `ModLoader` should be second
     - Reload your project
 
 3. Test
