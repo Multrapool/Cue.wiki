@@ -10,6 +10,7 @@ You'll need:
     - Enable `Export settings` -> `Delete auto-converted files`
     - Set the extract folder to whatever you'd like (a good option is a `decompiled` folder inside your Steam installation folder)
     - Click `Extract`
+    - If the resulting decompilation doesn't have a `project.godot` file in it, repeat step 1
 2. Set up your environment (todo: global plugin)
     - Open your decompiled Ultrapool in Godot 4.5.1
     - Search for the "Multrapool Bridge" plugin in the AssetLib page, add it to your project, and enable it
