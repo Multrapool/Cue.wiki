@@ -8,6 +8,7 @@ You'll need:
     - Select the .exe (or .apk)
     - Make sure all the files are checked, and that "Full Recovery" is selected
     - Enable `Export settings` -> `Delete auto-converted files`
+    - Set the extract folder to whatever you'd like (a good option is a `decompiled` folder inside your Steam installation folder)
     - Click `Extract`
 2. Set up your environment (todo: global plugin)
     - Open your decompiled Ultrapool in Godot 4.5.1
