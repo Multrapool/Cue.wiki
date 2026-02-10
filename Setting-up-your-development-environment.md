@@ -7,7 +7,7 @@ You'll need:
     - `RE Tools` -> `Recover project`
     - Select the .exe (or .apk)
     - Make sure all the files are checked, and that "Full Recovery" is selected
-    - Check `Export settings` -> `Delete auto-converted files`
+    - Enable `Export settings` -> `Delete auto-converted files`
     - Click `Extract`
 2. Set up your environment (todo: global plugin)
     - Open your decompiled Ultrapool in Godot 4.5.1
