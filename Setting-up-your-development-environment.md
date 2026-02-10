@@ -19,7 +19,7 @@ You'll need:
     - Reload your project
 
 3. Test
-    - Hit the play button on the top menubar. Ultraball should play! If you've installed everything correct, you should see the Multraball ball in the center of the table.
+    - Hit the play button on the top menubar. Ultraball should play! If you've installed everything correct, you should see the Multrapool ball in the center of the table.
 
 you are now ready to start developing your mod :3
 
