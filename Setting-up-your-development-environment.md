@@ -6,7 +6,7 @@ You'll need:
 1. Decompile Ultrapool with Godot RE Tools. This will be your modding environment
     - `RE Tools` -> `Recover project`
     - Select the .exe (or .apk)
-    - Make sure all the files are selected, and that "Full Recovery" is selected
+    - Make sure all the files are checked, and that "Full Recovery" is selected
     - Check `Export settings` -> `Delete auto-converted files`
     - Click `Extract`
 2. Set up your environment (todo: global plugin)
