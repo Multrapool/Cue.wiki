@@ -31,7 +31,7 @@ Next, edit the `BallResource` with your desired properties. Here's a cheatsheet 
 - `can_drop`: If the ball can show up in the shop.
 - `rarity`: The rarity of your ball. This influences how often they show up in the shop, how much they cost, their likelihood of spawning higher than level 1, and their likelihood of spawning mixed.
 - `tags`: An array of tags that your ball has. Look through the vanilla balls to see what tags you might want; these affect some balls's abilities (like the TAG_FRIEND tag marking a ball as buffable by Pet Food)
-- `base_score`: The default score your ball will have when pocketed.
+- `base_score`: The default score your ball will have when pocketed, and how much score the ball will gain when upgraded
 - `start_level`: Basically unused, you can leave this at 1
 - `pocket_effect`: Using custom events is preferred over this. The effect this ball should have when pocketed. If you want a custom effect, set this to your ball's name.
 - `start_round_effect`: Using custom events is preferred over this. The effect this ball should have when it **spawns**, not just when the round starts. If you want a custom effect, set this to your ball's name
