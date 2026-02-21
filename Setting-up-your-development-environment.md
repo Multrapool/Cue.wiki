@@ -1,5 +1,5 @@
 You'll need:
-- [Godot 4.5.1](https://godotengine.org/download/archive/4.5.1-stable)
+- [Godot 4.6](https://godotengine.org/download/archive/4.6-stable)
 - [Godot RE Tools](https://github.com/GDRETools/gdsdecomp/releases)
 - A steam install of Ultrapool (or an android APK, if you know what you're doing)
 
@@ -12,9 +12,10 @@ You'll need:
     - Click `Extract`
     - If the resulting decompilation doesn't have a `project.godot` file in it, repeat step 1
 2. Set up your environment
-    - Open your decompiled Ultrapool in Godot 4.5.1
+    - Open your decompiled Ultrapool in Godot 4.6
     - Search for the `Multrapool Bridge` plugin in the AssetLib page, add it to your project, and enable it
     - Go to `Project` > `Tools` > `Multrapool Bridge: Init Environment` and select it
+        - Note: If you don't see a success message in the console, reload your project and try again
     - Reload your project
 
 3. Test
