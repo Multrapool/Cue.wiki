@@ -16,6 +16,9 @@ You'll need:
     - Search for the `Multrapool Bridge` plugin in the AssetLib page, add it to your project, and enable it
     - Go to `Project` > `Tools` > `Multrapool Bridge: Init Environment` and select it
         - Note: If you don't see a success message in the console, reload your project and try again
+        - There might be some errors; that's ok! To solve this, do a couple things:
+            - Make sure both `A Mod Loader Hooks Exporter` and `Mod Loader Dev Tool` are enabled in Plugins
+            - Reload your project and try running `Multrapool Bridge: Init Environment` again
     - Reload your project
 
 3. Test
